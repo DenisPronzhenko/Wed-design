@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Замовлення товару</title>
+</head>
+<body>
+
+<h2 align="center">Форма замовлення товару</h2>
+
+<form action="#" method="get">
+
+    <p>
+        Номер банківського рахунку:
+        <input type="text" name="bank_account" size="30">
+    </p>
+
+    <p>
+        Особистий номер користувача:
+        <input type="text" name="user_number" size="30">
+    </p>
+
+    <p><b>Виберіть товари:</b></p>
+
+    <select name="products" size="5" multiple>
+        <option value="laptop">Ноутбук</option>
+        <option value="computer">Комп'ютер</option>
+        <option value="monitor">Монітор</option>
+        <option value="keyboard">Клавіатура</option>
+        <option value="mouse">Комп'ютерна миша</option>
+        <option value="headphones">Навушники</option>
+    </select>
+
+    <p><b>Коментар до замовлення:</b></p>
+
+    <textarea name="comment" rows="5" cols="50"
+              placeholder="Введіть ваш коментар..."></textarea>
+
+    <p><b>Вид оплати:</b></p>
+
+    <input type="radio" name="payment" value="cash" checked>
+    Готівковий розрахунок<br>
+
+    <input type="radio" name="payment" value="cashless">
+    Безготівковий розрахунок
+
+    <p><b>Додаткова інформація:</b></p>
+
+    <input type="checkbox" name="information" value="balance">
+    Дані про залишки на рахунку<br>
+
+    <input type="checkbox" name="information" value="payments">
+    Список останніх виплат по рахунку
+
+    <p>
+        <input type="submit" value="Оформити замовлення">
+        <input type="reset" value="Очистити форму">
+    </p>
+
+</form>
+
+</body>
+</html>

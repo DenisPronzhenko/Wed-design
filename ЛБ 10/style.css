@@ -1,0 +1,84 @@
+
+/* Загальні налаштування сайту */
+body {
+    background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    font-size: 18px;
+    color: #222;
+}
+
+/* Основний блок */
+.container {
+    background-color: rgba(255, 255, 255, 0.93);
+    margin: 30px 5%;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Заголовок першого рівня */
+h1 {
+    text-align: center;
+    font-weight: bold;
+    font-style: normal;
+    color: darkblue;
+}
+
+/* Заголовки другого рівня */
+h2 {
+    color: #1565a8;
+    font-style: normal;
+}
+
+/* Абзаци */
+p {
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1.6;
+}
+
+/* Зображення */
+img {
+    max-width: 100%;
+    width: 450px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Посилання */
+a:link {
+    color: green;
+    text-decoration: none;
+}
+
+a:visited {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:active {
+    color: blue;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Меню */
+.menu {
+    text-align: center;
+    padding: 15px;
+    background-color: #dceeff;
+    border-radius: 8px;
+}
+
+.menu a {
+    margin: 0 15px;
+    font-weight: bold;
+    font-style: normal;
+}

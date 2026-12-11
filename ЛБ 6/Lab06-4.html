@@ -1,0 +1,57 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Карта зображення</title>
+</head>
+<body>
+
+<h1 align="center">Моя вебсторінка</h1>
+
+<p>Натисніть на одну з фігур:</p>
+
+<canvas id="picture" width="430" height="400"
+        style="border:1px solid black; cursor:pointer;">
+</canvas>
+
+<script>
+var canvas = document.getElementById("picture");
+var ctx = canvas.getContext("2d");
+
+ctx.fillStyle = "lightblue";
+ctx.beginPath();
+ctx.arc(100, 100, 70, 0, Math.PI * 2);
+ctx.fill();
+
+ctx.fillStyle = "lightgreen";
+ctx.fillRect(200, 30, 200, 140);
+
+ctx.fillStyle = "orange";
+ctx.beginPath();
+ctx.moveTo(100, 220);
+ctx.lineTo(30, 350);
+ctx.lineTo(170, 350);
+ctx.closePath();
+ctx.fill();
+
+canvas.addEventListener("click", function(e) {
+    var r = canvas.getBoundingClientRect();
+    var x = e.clientX - r.left;
+    var y = e.clientY - r.top;
+
+    if ((x-100)*(x-100)+(y-100)*(y-100) <= 4900) {
+        window.location.href = "Lab01-9.html";
+    }
+    else if (x >= 200 && x <= 400 && y >= 30 && y <= 170) {
+        window.location.href = "Lab05-3.html";
+    }
+    else if (x >= 30 && x <= 170 && y >= 220 && y <= 350) {
+        window.location.href = "Lab06-3.html";
+    }
+});
+</script>
+
+</body>
+</html>
+```
